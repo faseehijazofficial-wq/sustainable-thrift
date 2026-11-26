@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://example.com/sustainable-thrifts/ with the production site URL before launch. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://example.com/sustainable-thrifts/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/sustainable-thrifts/shop.html</loc>
+  </url>
+  <url>
+    <loc>https://example.com/sustainable-thrifts/about.html</loc>
+  </url>
+  <url>
+    <loc>https://example.com/sustainable-thrifts/help.html</loc>
+  </url>
+  <url>
+    <loc>https://example.com/sustainable-thrifts/contact.html</loc>
+  </url>
+</urlset>
